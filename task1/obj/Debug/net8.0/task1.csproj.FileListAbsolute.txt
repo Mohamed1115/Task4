@@ -1,0 +1,14 @@
+/home/mohamed/Code/Net/sec5/task1/bin/Debug/net8.0/task1
+/home/mohamed/Code/Net/sec5/task1/bin/Debug/net8.0/task1.deps.json
+/home/mohamed/Code/Net/sec5/task1/bin/Debug/net8.0/task1.runtimeconfig.json
+/home/mohamed/Code/Net/sec5/task1/bin/Debug/net8.0/task1.dll
+/home/mohamed/Code/Net/sec5/task1/bin/Debug/net8.0/task1.pdb
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.GeneratedMSBuildEditorConfig.editorconfig
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.AssemblyInfoInputs.cache
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.AssemblyInfo.cs
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.csproj.CoreCompileInputs.cache
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.dll
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/refint/task1.dll
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.pdb
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/task1.genruntimeconfig.cache
+/home/mohamed/Code/Net/sec5/task1/obj/Debug/net8.0/ref/task1.dll

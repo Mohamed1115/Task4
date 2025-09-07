@@ -1,0 +1,14 @@
+/home/mohamed/Code/Net/sec5/task2/bin/Debug/net8.0/task2
+/home/mohamed/Code/Net/sec5/task2/bin/Debug/net8.0/task2.deps.json
+/home/mohamed/Code/Net/sec5/task2/bin/Debug/net8.0/task2.runtimeconfig.json
+/home/mohamed/Code/Net/sec5/task2/bin/Debug/net8.0/task2.dll
+/home/mohamed/Code/Net/sec5/task2/bin/Debug/net8.0/task2.pdb
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.GeneratedMSBuildEditorConfig.editorconfig
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.AssemblyInfoInputs.cache
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.AssemblyInfo.cs
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.csproj.CoreCompileInputs.cache
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.dll
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/refint/task2.dll
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.pdb
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/task2.genruntimeconfig.cache
+/home/mohamed/Code/Net/sec5/task2/obj/Debug/net8.0/ref/task2.dll
